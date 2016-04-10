@@ -2,7 +2,7 @@ Welcome to the shiny-winner wiki!
 
 To-Dos
 
-- CRUD for meeting
+- crUD for meeting
 - Connect to API
 - Add DB table indices
 - Update time as user navigates to any "page" via remote: true
@@ -11,8 +11,7 @@ To-Dos
 
 Quirks
 
-- Double-click needed to display Notes new.js.erb 
-- Console.log += 1 in the Notes new.js.erb after it's hidden and redisplayed
+- Create error message doesn't disappear after form is successfully submitted
 
 
 
