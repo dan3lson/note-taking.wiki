@@ -12,6 +12,5 @@ To-Dos
 
 Quirks
 
-- Create error message doesn't disappear after form is successfully submitted
 
 
