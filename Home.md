@@ -5,7 +5,7 @@ To-Dos
 - Add DB table indices (don't forget created_at for meetings)
 - Update time as user navigates to any "page" via remote: true
 - Update note type icons underneath meeting subject as user deletes a note/note type via remote: true
-- Create calendar view
+- Update time_ago_in_words(note.updated_at)
 - Complete tests
 
 Quirks
