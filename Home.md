@@ -2,7 +2,7 @@ Welcome to the shiny-winner wiki!
 
 To-Dos
 
-- Add DB table indices (don't forget created_at for meetings)
+- Add notes index page
 - Update time as user navigates to any "page" via remote: true
 - Update note type icons underneath meeting subject as user deletes a note/note type via remote: true
 - Update time_ago_in_words(note.updated_at)
