@@ -2,6 +2,7 @@ Welcome to the shiny-winner wiki!
 
 To-Dos
 
+- Refresh last updated info on card after meeting action
 - When going to meetings index page, if meeting exists, don't just skip creation, but also update attributes to reflect any new changes on the calendar front
 - Begin/rescue "JSON::ParserError in MeetingsController#index -> A JSON text must at least contain two octets!" error
 - Add note type cycle
